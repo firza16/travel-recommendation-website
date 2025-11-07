@@ -1,0 +1,81 @@
+{
+      "countries": [
+        {
+          "id": 1,
+          "name": "Australia",
+          "cities": [
+            {
+              "name": "Sydney, Australia",
+              "imageUrl": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+              "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
+            },
+            {
+              "name": "Melbourne, Australia",
+              "imageUrl": "https://images.unsplash.com/photo-1470294402047-fc1b5f39bd99?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=874",
+              "description": "A cultural hub famous for its art, food, and diverse neighborhoods."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Japan",
+          "cities": [
+            {
+              "name": "Tokyo, Japan",
+              "imageUrl": "https://images.unsplash.com/photo-1551322120-c697cf88fbdc?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=869",
+              "description": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture."
+            },
+            {
+              "name": "Kyoto, Japan",
+              "imageUrl": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+              "description": "Known for its historic temples, gardens, and traditional tea houses."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Brazil",
+          "cities": [
+            {
+              "name": "Rio de Janeiro, Brazil",
+              "imageUrl": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+              "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks."
+            },
+            {
+              "name": "São Paulo, Brazil",
+              "imageUrl": "https://images.unsplash.com/photo-1696708430962-d303db58fbc6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+              "description": "The financial hub with diverse culture, arts, and a vibrant nightlife."
+            }
+          ]
+        }
+      ],
+    "temples": [
+      {
+        "id": 1,
+        "name": "Angkor Wat, Cambodia",
+        "imageUrl": "https://plus.unsplash.com/premium_photo-1661963188432-5de8a11f21a7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+        "description": "A UNESCO World Heritage site and the largest religious monument in the world."
+      },
+      {
+        "id": 2,
+        "name": "Taj Mahal, India",
+        "imageUrl": "https://plus.unsplash.com/premium_photo-1697729441569-f706fdd1f71c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+        "description": "An iconic symbol of love and a masterpiece of Mughal architecture."
+      }
+    ],
+    "beaches": [
+      {
+        "id": 1,
+        "name": "Bora Bora, French Polynesia",
+        "imageUrl": "https://images.unsplash.com/photo-1706461168280-da6986cd91ec?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=993",
+        "description": "An island known for its stunning turquoise waters and luxurious overwater bungalows."
+      },
+      {
+        "id": 2,
+        "name": "Copacabana Beach, Brazil",
+        "imageUrl": "https://images.unsplash.com/photo-1596573677494-accc8fbe89e8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=868",
+        "description": "A famous beach in Rio de Janeiro, Brazil, with a vibrant atmosphere and scenic views."
+      }
+    ]
+  }
+  
